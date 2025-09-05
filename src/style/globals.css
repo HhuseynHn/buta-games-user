@@ -1,13 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
 html {
   font-family: 'Inter', sans-serif;
   font-size: clamp(14px, 1vw + 0.5rem, 16px);
   line-height: 1.6;
   color: #ffffff;
   scroll-behavior: smooth;
-  background-color: #000000; 
+  background-color: #000000;
 }
 
-body, div, section, article, main, header, footer, nav {
+body,
+div,
+section,  
+article,
+main,
+header,
+footer,
+nav {
   margin: 0;
   padding: 0;
   font-size: inherit;
@@ -15,8 +27,24 @@ body, div, section, article, main, header, footer, nav {
   color: inherit;
 }
 
-h1, h2, h3, h4, h5, h6, p, span, strong, em, small, label, a, li, blockquote, code, pre {
-  color: #ffffff;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+strong,
+em,
+small,
+label,
+a,
+li,
+blockquote,
+code,
+pre {
+  /* color: #ffffff; */
 }
 
 h1 {
@@ -61,7 +89,12 @@ h6 {
   margin: 1rem 0 0.5rem 0;
 }
 
-p, span, strong, em, small, label {
+p,
+span,
+strong,
+em,
+small,
+label {
   font-size: clamp(0.875rem, 1vw + 0.5rem, 1rem);
   line-height: 1.6;
   margin: 0 0 1rem 0;
@@ -77,7 +110,8 @@ a:hover {
   text-decoration: underline;
 }
 
-ul, ol {
+ul,
+ol {
   margin: 0 0 1rem 1.5rem;
   padding: 0;
 }
@@ -93,7 +127,8 @@ blockquote {
   font-style: italic;
 }
 
-code, pre {
+code,
+pre {
   font-family: 'Courier New', monospace;
   background-color: #222222;
   padding: 0.2rem 0.4rem;
@@ -108,7 +143,8 @@ table {
   font-size: clamp(0.875rem, 1vw + 0.5rem, 1rem);
 }
 
-th, td {
+th,
+td {
   padding: 0.5rem;
   border: 1px solid #555555;
   text-align: left;
@@ -120,7 +156,9 @@ img {
   height: auto;
 }
 
-input, textarea, select {
+input,
+textarea,
+select {
   font-family: inherit;
   font-size: clamp(0.875rem, 1vw + 0.5rem, 1rem);
   line-height: inherit;
@@ -154,6 +192,7 @@ hr {
 }
 
 
-header,footer{
-      background-color: #262626; 
+header,
+footer {
+  background-color: #262626;
 }
